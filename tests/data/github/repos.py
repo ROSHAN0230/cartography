@@ -112,6 +112,7 @@ GET_REPOS: List[dict[str, Any]] = [
     {
         "name": "SampleRepo2",
         "nameWithOwner": "simpsoncorp/SampleRepo2",
+        "databaseId": 100002,
         "primaryLanguage": {
             "name": "Python",
         },
@@ -152,6 +153,7 @@ GET_REPOS: List[dict[str, Any]] = [
     {
         "name": "cartography",
         "nameWithOwner": "lyft/cartography",
+        "databaseId": 100003,
         "primaryLanguage": {"name": "Python"},
         "url": "https://github.com/cartography-cncf/cartography",
         "sshUrl": "git@github.com:lyft/cartography.git",
