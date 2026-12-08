@@ -173,6 +173,13 @@ def test_sync_github_repos(
         ("https://github.com/cartography-cncf/cartography", True),
     }
 
+    # Assert - Verify database_id is persisted on GitHubRepository nodes
+    assert check_nodes(neo4j_session, "GitHubRepository", ["id", "database_id"]) == {
+        ("https://github.com/simpsoncorp/sample_repo", None),
+        ("https://github.com/simpsoncorp/SampleRepo2", 100002),
+        ("https://github.com/cartography-cncf/cartography", 100003),
+    }
+
 
 @patch.object(
     cartography.intel.github.repos,
